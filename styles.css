@@ -1,0 +1,49 @@
+* {
+	padding: 0;
+	margin: 0;
+}
+body {
+}
+header {
+	display: flex;
+	flex-direction: column;
+	background-color: #24053e;
+	gap: 50px;
+}
+.head1 {
+	display: flex;
+	justify-content: space-between;
+}
+.h21 {
+	color: white;
+	text-decoration: underline #44ffa1;
+	font-family: "Manrope";
+	font-weight: 700;
+	font-size: 18px;
+	line-height: 180%;
+}
+.head2 {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	text-align: center;
+	align-items: center;
+	gap: 40px;
+}
+h1 {
+	color: white;
+	font-family: "Fraunces";
+	font-weight: 600;
+	font-size: 48px;
+}
+.span1 {
+	text-decoration: underline #44ffa1;
+}
+.head2 p {
+	display: flex;
+	font-family: "Manrope";
+	background-color: #44ffa1;
+	padding: 12px 32px;
+	font-weight: 700;
+	font-size: 16px;
+}
